@@ -27,6 +27,7 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | Proje | Ne | Teknoloji |
 |---|---|---|
 | [Kayıt Haftası Rezervasyon Sunucusu](https://github.com/HalittBulut/booking-scheduler) | FCFS, SJF, öncelik ve Round Robin zamanlama simülatörü, kilit tabanlı canlı mod (2 kişilik takım) | Python · JavaScript |
+| [Cryptography Lab](https://github.com/HalittBulut/cryptography-lab) | GF(2^m) aritmetiği, Rabin indirgenemezlik testi, S-kutusu üretimi ve DDT/LAT analizi | Python · Tkinter |
 | [Market Sales Classifier](https://github.com/HalittBulut/market-sales-classifier) | Sıfırdan KNN ve Karar Ağacı ile müşteri sınıflandırma | Java · Swing |
 | [Makale Graf Analizi](https://github.com/HalittBulut/makale-graf-analiz) | Atıf ağında betweenness, k-core ve H-index analizi | C++ · Qt |
 
