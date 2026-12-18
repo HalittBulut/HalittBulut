@@ -20,16 +20,6 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | 🔒 [Çalışma Arkadaşım](https://github.com/HalittBulut/calisma-arkadasim) | Seninle ders çalışan, odaklandıkça seviye atlayan masaüstü karakteri | Electron · JavaScript |
 | [Terminal Notepad](https://github.com/HalittBulut/terminal-notepad) | Windows konsolunda çalışan metin editörü | C |
 
-### Oyunlar
-
-| Proje | Ne | Teknoloji |
-|---|---|---|
-| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
-| 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
-| 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
-| [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
-| [Roll a Ball](https://github.com/HalittBulut/roll-a-ball) | Elmas toplamalı 3D top oyunu | Unity · C# |
-
 ### Sistemler, veri ve algoritmalar
 
 | Proje | Ne | Teknoloji |
@@ -39,5 +29,15 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | [Makale Graf Analizi](https://github.com/HalittBulut/makale-graf-analiz) | Atıf ağında betweenness, k-core ve H-index analizi | C++ · Qt |
 | [Veri Yapıları](https://github.com/HalittBulut/veri-yapilari) | Bağlı liste, kuyruk, yığın, sıralama ve arama | C |
 | [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
+
+### Oyunlar
+
+| Proje | Ne | Teknoloji |
+|---|---|---|
+| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
+| 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
+| 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
+| [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
+| [Roll a Ball](https://github.com/HalittBulut/roll-a-ball) | Elmas toplamalı 3D top oyunu | Unity · C# |
 
 🔒 işaretli projelerin kodu kapalı.
