@@ -11,6 +11,8 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
 
+**Öne çıkanlar:** [Raf](https://github.com/HalittBulut/raf) · [Kontrolement](https://github.com/HalittBulut/kontrolement) (game jam 3.'sü) · [Kayıt Haftası](https://github.com/HalittBulut/booking-scheduler)
+
 ### Masaüstü uygulamaları ve araçlar
 
 | Proje | Ne | Teknoloji |
@@ -32,8 +34,8 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 
 | Proje | Ne | Teknoloji |
 |---|---|---|
-| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
-| 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
+| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) ▶ Oyna | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
+| 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) ▶ Oyna | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
 | [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
 
