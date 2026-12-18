@@ -11,28 +11,33 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
 
-### Öne çıkan projeler
+### Masaüstü uygulamaları ve araçlar
 
 | Proje | Ne | Teknoloji |
 |---|---|---|
 | 🔒 [Raf](https://github.com/HalittBulut/raf) | Masaüstünü gerçek klasörlerin aynası olan raflarla düzenleyen Windows uygulaması | C# · WPF · .NET 8 |
+| 🔒 [Asset Maker](https://github.com/HalittBulut/asset-maker) | İnternetsiz çalışan 2D oyun asset üretim aracı | C# · Avalonia · Python |
+| 🔒 [Çalışma Arkadaşım](https://github.com/HalittBulut/calisma-arkadasim) | Seninle ders çalışan, odaklandıkça seviye atlayan masaüstü karakteri | Electron · JavaScript |
+| [Terminal Notepad](https://github.com/HalittBulut/terminal-notepad) | Windows konsolunda çalışan metin editörü | C |
+
+### Oyunlar
+
+| Proje | Ne | Teknoloji |
+|---|---|---|
 | 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
 | 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
-| 🔒 [Asset Maker](https://github.com/HalittBulut/asset-maker) | İnternetsiz çalışan 2D oyun asset üretim aracı | C# · Avalonia · Python |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
-| 🔒 [Çalışma Arkadaşım](https://github.com/HalittBulut/calisma-arkadasim) | Seninle ders çalışan, odaklandıkça seviye atlayan masaüstü karakteri | Electron · JavaScript |
 | [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
+| [Roll a Ball](https://github.com/HalittBulut/roll-a-ball) | Elmas toplamalı 3D top oyunu | Unity · C# |
 
-### Laboratuvar ve ders projeleri
+### Sistemler, veri ve algoritmalar
 
 | Proje | Ne | Teknoloji |
 |---|---|---|
 | [Kayıt Haftası Rezervasyon Sunucusu](https://github.com/HalittBulut/booking-scheduler) | FCFS, SJF, öncelik ve Round Robin zamanlama simülatörü, kilit tabanlı canlı mod (2 kişilik takım) | Python · JavaScript |
 | [Market Sales Classifier](https://github.com/HalittBulut/market-sales-classifier) | Sıfırdan KNN ve Karar Ağacı ile müşteri sınıflandırma | Java · Swing |
 | [Makale Graf Analizi](https://github.com/HalittBulut/makale-graf-analiz) | Atıf ağında betweenness, k-core ve H-index analizi | C++ · Qt |
-| [Terminal Notepad](https://github.com/HalittBulut/terminal-notepad) | Windows konsolunda çalışan metin editörü | C |
-| [Roll a Ball](https://github.com/HalittBulut/roll-a-ball) | Elmas toplamalı 3D top oyunu | Unity · C# |
-| [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
 | [Veri Yapıları](https://github.com/HalittBulut/veri-yapilari) | Bağlı liste, kuyruk, yığın, sıralama ve arama | C |
+| [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
 
 🔒 işaretli projelerin kodu kapalı.
