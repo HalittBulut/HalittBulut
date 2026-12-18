@@ -16,8 +16,8 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | Proje | Ne | Teknoloji |
 |---|---|---|
 | 🔒 [Raf](https://github.com/HalittBulut/raf) | Masaüstünü gerçek klasörlerin aynası olan raflarla düzenleyen Windows uygulaması | C# · WPF · .NET 8 |
-| [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
-| 🔒 [Demonicat](https://github.com/HalittBulut/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
+| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
+| 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
 | 🔒 [Asset Maker](https://github.com/HalittBulut/asset-maker) | İnternetsiz çalışan 2D oyun asset üretim aracı | C# · Avalonia · Python |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
 | 🔒 [Çalışma Arkadaşım](https://github.com/HalittBulut/calisma-arkadasim) | Seninle ders çalışan, odaklandıkça seviye atlayan masaüstü karakteri | Electron · JavaScript |
@@ -35,4 +35,4 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
 | [Veri Yapıları](https://github.com/HalittBulut/veri-yapilari) | Bağlı liste, kuyruk, yığın, sıralama ve arama | C |
 
-🔒 işaretli projelerin kodu kapalı, depoları tanıtım amaçlı.
+🔒 işaretli projelerin kodu kapalı.
