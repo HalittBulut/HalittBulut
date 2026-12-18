@@ -27,8 +27,6 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | [Kayıt Haftası Rezervasyon Sunucusu](https://github.com/HalittBulut/booking-scheduler) | FCFS, SJF, öncelik ve Round Robin zamanlama simülatörü, kilit tabanlı canlı mod (2 kişilik takım) | Python · JavaScript |
 | [Market Sales Classifier](https://github.com/HalittBulut/market-sales-classifier) | Sıfırdan KNN ve Karar Ağacı ile müşteri sınıflandırma | Java · Swing |
 | [Makale Graf Analizi](https://github.com/HalittBulut/makale-graf-analiz) | Atıf ağında betweenness, k-core ve H-index analizi | C++ · Qt |
-| [Veri Yapıları](https://github.com/HalittBulut/veri-yapilari) | Bağlı liste, kuyruk, yığın, sıralama ve arama | C |
-| [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
 
 ### Oyunlar
 
@@ -38,6 +36,16 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
 | [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
+
+<details>
+<summary>Ders çalışmaları</summary>
+
+| Proje | Ne | Teknoloji |
+|---|---|---|
 | [Roll a Ball](https://github.com/HalittBulut/roll-a-ball) | Elmas toplamalı 3D top oyunu | Unity · C# |
+| [Veri Yapıları](https://github.com/HalittBulut/veri-yapilari) | Bağlı liste, kuyruk, yığın, sıralama ve arama | C |
+| [NYP Lab'ları](https://github.com/HalittBulut/nyp-lablari) | Kütüphane analitiği ve akıllı ev cihazları simülasyonu | Java |
+
+</details>
 
 🔒 işaretli projelerin kodu kapalı.
