@@ -16,6 +16,7 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 | Proje | Ne | Teknoloji |
 |---|---|---|
 | 🔒 [Raf](https://github.com/HalittBulut/raf) | Masaüstünü gerçek klasörlerin aynası olan raflarla düzenleyen Windows uygulaması | C# · WPF · .NET 8 |
+| [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
 | 🔒 [Demonicat](https://github.com/HalittBulut/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
 | 🔒 [Asset Maker](https://github.com/HalittBulut/asset-maker) | İnternetsiz çalışan 2D oyun asset üretim aracı | C# · Avalonia · Python |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
@@ -26,6 +27,7 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 
 | Proje | Ne | Teknoloji |
 |---|---|---|
+| [Kayıt Haftası Rezervasyon Sunucusu](https://github.com/HalittBulut/booking-scheduler) | FCFS, SJF, öncelik ve Round Robin zamanlama simülatörü, kilit tabanlı canlı mod (2 kişilik takım) | Python · JavaScript |
 | [Market Sales Classifier](https://github.com/HalittBulut/market-sales-classifier) | Sıfırdan KNN ve Karar Ağacı ile müşteri sınıflandırma | Java · Swing |
 | [Makale Graf Analizi](https://github.com/HalittBulut/makale-graf-analiz) | Atıf ağında betweenness, k-core ve H-index analizi | C++ · Qt |
 | [Terminal Notepad](https://github.com/HalittBulut/terminal-notepad) | Windows konsolunda çalışan metin editörü | C |
