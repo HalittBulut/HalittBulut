@@ -32,7 +32,7 @@ Kocaeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Fikir
 
 | Proje | Ne | Teknoloji |
 |---|---|---|
-| 🔒 [Kontrolement](https://github.com/HalittBulut/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
+| 🔒 [Kontrolement](https://ekmek43.itch.io/kontrolement) | 41 Playlab Game Jam'de 20 takım arasında üçüncü olan izometrik aksiyon-macera oyunu (3 kişilik takım) | Godot 4 |
 | 🔒 [Demonicat](https://ekmek43.itch.io/demonicat) | Şeytani kedi Kömür'lü FPS game jam oyunu (2 kişilik takım) | Godot 4 |
 | 🔒 [Kuyu Başı](https://github.com/HalittBulut/kuyu-basi) | Su akışı simülasyonlu çiftlik clicker | Godot 4 |
 | [Zümrüt Vadi](https://github.com/HalittBulut/zumrut-vadi) | 2D tower defense, dalga sistemi ve olay günlüğü | Unity · C# |
